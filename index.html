@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>SecurAI | Enterprise AI Cybersecurity Platform</title>
+    <meta name="description" content="SecurAI is an enterprise-grade AI-powered cybersecurity platform for real-time threat detection, URL analysis, phishing checks, malware metadata scanning, and virtual threat intelligence." />
+    
+    <!-- Open Graph / Social Link Preview Meta Tags -->
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="SecurAI | Enterprise Threat Intelligence Platform" />
+    <meta property="og:description" content="Real-time AI threat detection, URL scanner, email phishing check, password vulnerability analyzer, and malware metadata scanner." />
+    <meta property="og:site_name" content="SecurAI Platform" />
+    
+    <!-- Twitter Meta Tags -->
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="SecurAI | Enterprise Threat Intelligence Platform" />
+    <meta name="twitter:description" content="Real-time AI threat detection, URL scanner, email phishing check, password vulnerability analyzer, and malware metadata scanner." />
+    <script>
+      // Silence benign Vite HMR / WebSocket connection errors in sandboxed environment
+      window.addEventListener('unhandledrejection', (event) => {
+        const msg = event.reason?.message || '';
+        const stack = event.reason?.stack || '';
+        if (
+          msg.includes('WebSocket') || 
+          msg.includes('vite') || 
+          msg.includes('HMR') ||
+          stack.includes('vite') ||
+          stack.includes('hmr')
+        ) {
+          event.preventDefault();
+          event.stopPropagation();
+        }
+      });
+      window.addEventListener('error', (event) => {
+        const msg = event.message || '';
+        if (
+          msg.includes('WebSocket') || 
+          msg.includes('vite') || 
+          msg.includes('HMR')
+        ) {
+          event.preventDefault();
+          event.stopPropagation();
+        }
+      });
+    </script>
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>
+
